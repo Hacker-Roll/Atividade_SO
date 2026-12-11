@@ -1,0 +1,1 @@
+Bom dia professora Luciana primeiro execute o 01_preparar.sh para preparar o cenario do projeto e depois execute o 02_executar_xperimento.sh para dar certo muito obrigado pela atenção <3!!!
